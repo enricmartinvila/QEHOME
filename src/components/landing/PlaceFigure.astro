@@ -1,0 +1,21 @@
+---
+import { PHOTO_CREDIT, PLACE_PHOTOS, type PlacePhotoKey } from "../../constants/placePhotos"
+import { getTranslations, type Lang } from "../../constants/i18n"
+
+interface Props {
+	lang: Lang
+	photo: PlacePhotoKey
+}
+
+const { lang, photo } = Astro.props
+const p = PLACE_PHOTOS[photo]
+---
+
+<figure class="mb-5">
+	<img src={p.src} alt={p.alt[lang]} width={p.width} height={p.height} class="aspect-[3/2] w-full rounded-xl object-cover" loading="lazy" decoding="async" />
+	<figcaption class="mt-1.5 text-xs text-stone-500">
+		{getTranslations(lang).guideUi.photoBy}
+		<a href={p.source} target="_blank" rel="noopener noreferrer" class="underline">{PHOTO_CREDIT.author}</a>,
+		<a href={PHOTO_CREDIT.licenseUrl} target="_blank" rel="noopener noreferrer license" class="underline">{PHOTO_CREDIT.license}</a>
+	</figcaption>
+</figure>

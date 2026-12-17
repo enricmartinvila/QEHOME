@@ -1,0 +1,26 @@
+---
+import { getTranslations, type Lang } from "../../constants/i18n"
+import { apartmentPhotoAlt } from "../../constants/placePhotos"
+import { localizedPath } from "../../constants/site"
+import Icon from "./Icon.astro"
+
+interface Props {
+	lang: Lang
+}
+
+const { lang } = Astro.props
+const ui = getTranslations(lang).guideUi
+const photo = "/images/hab3.webp"
+---
+
+<aside id="donde-dormir" class="reveal grid scroll-mt-28 overflow-hidden rounded-3xl bg-night text-white shadow-sm sm:grid-cols-[0.8fr_1.2fr]">
+	<img src={photo} alt={apartmentPhotoAlt(lang, photo)} class="aspect-[16/9] h-full w-full object-cover sm:aspect-auto" width="1920" height="1280" loading="lazy" decoding="async" />
+	<div class="p-6 sm:p-8">
+		<h2 class="text-xl font-bold leading-snug md:text-2xl">{ui.stayTitle}</h2>
+		<p class="mt-3 text-[15px] leading-relaxed text-white/80">{ui.stayText}</p>
+		<a href={localizedPath(lang)} class="mt-5 inline-flex items-center gap-2 rounded-full bg-brand-cta px-5 py-3 text-sm font-semibold text-night transition hover:-translate-y-0.5">
+			{ui.stayCta}
+			<Icon name="arrow" class="h-4 w-4" />
+		</a>
+	</div>
+</aside>

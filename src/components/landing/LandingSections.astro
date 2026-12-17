@@ -3,6 +3,7 @@ import { getTranslations, type Lang } from "../../constants/i18n"
 import { localizedPath } from "../../constants/site"
 import type { SectionDecor } from "../../constants/landingDecor"
 import Icon from "./Icon.astro"
+import PlaceFigure from "./PlaceFigure.astro"
 import RichText from "./RichText.astro"
 
 export interface LandingLink {
@@ -31,9 +32,11 @@ interface Props {
 	lang: Lang
 	sections: LandingSection[]
 	decor?: SectionDecor[]
+	/** Index of the section after which the slot is shown */
+	slotAfter?: number
 }
 
-const { lang, sections, decor = [] } = Astro.props
+const { lang, sections, decor = [], slotAfter } = Astro.props
 const t = getTranslations(lang)
 const guideUi = t.guideUi
 const photos = t.gallery.photos as Record<string, { alt: string }>
@@ -62,6 +65,7 @@ function itemsMode(items: string[]): "chips" | "labelled" | "list" {
 			const mode = section.items ? itemsMode(section.items) : null
 			const hasBody = Boolean(section.paragraphs?.length)
 			return (
+				<>
 				<article
 					id={section.id}
 					class="reveal scroll-mt-28 overflow-hidden rounded-3xl border border-stone-200/80 bg-white shadow-sm"
@@ -185,8 +189,9 @@ function itemsMode(items: string[]): "chips" | "labelled" | "list" {
 
 						{section.subsections && !isTimeline && (
 							<div class:list={["mt-8 grid gap-4", section.subsections.length > 1 && "md:grid-cols-2"]}>
-								{section.subsections.map((sub) => (
+								{section.subsections.map((sub, i) => (
 									<div class="flex flex-col rounded-2xl bg-paper p-5 ring-1 ring-stone-100 transition hover:bg-white hover:shadow-md hover:ring-brand/25 md:p-6">
+										{d?.subPhotos?.[i] && <PlaceFigure lang={lang} photo={d.subPhotos[i]!} />}
 										<h3 class="flex items-center gap-2.5 text-base font-bold text-ink md:text-lg">
 											<span class="h-2 w-2 flex-shrink-0 rounded-full bg-brand" aria-hidden="true" />
 											{sub.title}
@@ -247,6 +252,8 @@ function itemsMode(items: string[]): "chips" | "labelled" | "list" {
 						)}
 					</div>
 				</article>
+				{sectionIndex === slotAfter && <slot />}
+				</>
 			)
 		})
 	}

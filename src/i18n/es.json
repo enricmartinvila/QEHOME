@@ -58,7 +58,7 @@
 			"metaDescription": "Alojamiento en Manresa para el Camino Ignaciano con entrada autónoma, cocina, 2 dormitorios y parking. Información útil para tu llegada a la ciudad."
 		},
 		"montserrat": {
-			"title": "Visitar Montserrat desde Manresa: guía y cómo llegar | QEhome",
+			"title": "Visitar Montserrat desde Manresa: cómo llegar | QEhome",
 			"metaDescription": "Guía para visitar Montserrat desde Manresa: cómo llegar en coche o tren, qué ver, transportes y cómo organizar una excursión de un día."
 		},
 		"enoturismo": {
@@ -80,6 +80,14 @@
 		"cardona": {
 			"title": "Visitar Cardona desde Manresa: Muntanya de Sal | QEhome",
 			"metaDescription": "Guía para visitar Cardona desde Manresa: cómo llegar, la Muntanya de Sal, el castillo y la colegiata, ruta de medio día y consejos con niños."
+		},
+		"llum": {
+			"title": "Festa de la Llum y Aixada 2027 en Manresa | QEhome",
+			"metaDescription": "Fechas de la Festa de la Llum y la Fira de l'Aixada 2027 en Manresa, historia de la luz de 1345, actos, Transéquia y consejos para aparcar."
+		},
+		"llegar": {
+			"title": "Cómo llegar a Manresa desde Barcelona | QEhome",
+			"metaDescription": "Cómo ir de Barcelona a Manresa en tren FGC o R4, autobús e22 o coche: duración, estaciones, precios, peajes de la C-16 y opción desde el aeropuerto."
 		}
 	},
 	"relatedLandings": {
@@ -94,7 +102,9 @@
 			"familias": "Apartamento para familias",
 			"hospital": "Cerca del Hospital de Manresa",
 			"trabajo": "Estancias de trabajo",
-			"cardona": "Cardona desde Manresa"
+			"cardona": "Cardona desde Manresa",
+			"llum": "Festa de la Llum y Aixada",
+			"llegar": "Llegar desde Barcelona"
 		}
 	},
 	"differentiatorsLink": "Más sobre parking y cargador eléctrico",
@@ -189,6 +199,10 @@
 			{
 				"q": "¿Dónde está QEhome?",
 				"a": "QEhome está en Carrer Doctor Esteve 9, en el centro de Manresa. La estación FGC Manresa-Baixador queda a pocos minutos a pie."
+			},
+			{
+				"q": "¿Qué hay cerca del apartamento a pie?",
+				"a": "La estación FGC Manresa-Baixador está a 6 minutos, UManresa a 8 y la Plaça Major, en el casco histórico, a unos 20. Puedes dejar el coche en la plaza del edificio y moverte a pie."
 			},
 			{
 				"q": "¿El parking está incluido?",
@@ -291,7 +305,7 @@
 				"title": "Cómo llegar a Manresa desde fuera",
 				"paragraphs": [
 					"En tren, la opción más directa para la universidad es la línea R5 de FGC desde Barcelona-Plaça Espanya hasta Manresa-Baixador, la parada que recomienda UManresa. Desde allí tienes unos minutos a pie hasta QEhome.",
-					"Con Renfe, las líneas R4 (Rodalies) y R12 (regional) llegan a la estación de Manresa, en la parte baja de la ciudad, junto al río Cardener. Desde allí hasta el apartamento es mejor ir en taxi o calcular un paseo más largo.",
+					"Con Renfe, las líneas R4 (Rodalies) y RL4 (regional, desde Lleida y Terrassa) llegan a la estación de Manresa, en la parte baja de la ciudad, junto al río Cardener. Desde allí hasta el apartamento es mejor ir en taxi o calcular un paseo más largo.",
 					"En coche, desde Barcelona se llega por la C-16 (con peaje) o por la A-2 y la C-55 (sin peaje), en torno a una hora. Si vienes desde el aeropuerto de El Prat, el tiempo es parecido en coche; en transporte público hay que enlazar en Barcelona."
 				]
 			},
@@ -602,17 +616,21 @@
 				],
 				"items": [
 					"Festa de la Llum (febrero): la gran fiesta tradicional de Manresa, alrededor del 21 de febrero, que recuerda la leyenda de la luz de 1345 ligada a la Séquia.",
-					"Fira de l'Aixada (febrero): mercado y recreación medieval por las calles del centro histórico, coincidiendo con la Festa de la Llum.",
+					"Fira de l'Aixada (27 y 28 de febrero de 2027): mercado y recreación medieval por las calles del centro histórico, el fin de semana posterior a la Festa de la Llum.",
 					"Festa Major (finales de agosto): conciertos, cultura popular y actividades por toda la ciudad.",
 					"Fira Mediterrània (otoño): uno de los principales mercados de artes escénicas y cultura popular de Cataluña, con espectáculos en calles y teatros."
 				],
-				"tip": "En fechas de fiesta la ocupación sube y el aparcamiento en el centro se complica. Si venís en coche, reservar con plaza incluida evita buscar sitio."
+				"tip": "En fechas de fiesta la ocupación sube y el aparcamiento en el centro se complica. Si venís en coche, reservar con plaza incluida evita buscar sitio.",
+				"link": {
+					"label": "Guía: Festa de la Llum y Aixada 2027",
+					"slug": "festa-de-la-llum-aixada-manresa"
+				}
 			},
 			{
 				"title": "Consejos prácticos para visitar Manresa",
 				"paragraphs": [
 					"Cómo moverse: el centro histórico y buena parte de los puntos principales se recorren a pie. Para el Parc de l'Agulla o salidas por el Bages, el coche suele ser más práctico.",
-					"Cómo llegar en tren: Manresa tiene conexiones de FGC y Renfe. Turismo de Manresa cita las líneas FGC R5 y R50, y las líneas Renfe R4 y R12. No fijamos tiempos de viaje porque horarios y servicios pueden cambiar.",
+					"Cómo llegar en tren: Manresa tiene conexiones de FGC y Renfe. Las líneas son R5 y R50 de FGC, y R4 y RL4 de Renfe. Tienes tiempos, precios y estaciones en la guía para [[llegar a Manresa desde Barcelona|como-llegar-manresa-desde-barcelona]].",
 					"Horarios: para museos, monumentos y espacios visitables, consulta siempre las páginas oficiales antes de ir. Es especialmente relevante en lugares como el Carrer del Balç, que actualmente figura como cerrado temporalmente.",
 					"Si vienes en coche, QEhome dispone de [[parking privado y cargador para vehículo eléctrico|apartamento-parking-manresa]].",
 					"Para una excursión de medio día, [[Cardona y su Muntanya de Sal|visitar-cardona-desde-manresa]] queda a unos 35 minutos en coche."
@@ -679,7 +697,7 @@
 			},
 			{
 				"q": "¿Cómo se llega a Manresa desde Barcelona?",
-				"a": "En tren con FGC (R5 y R50 desde Plaça Espanya) o Renfe (R4 y R12), o en coche por la C-16 o la C-55, en torno a una hora."
+				"a": "En tren con FGC (R5 y R50 desde Plaça Espanya) o Rodalies (R4), alrededor de 1 h 30 min. En coche por la C-16 o la C-55, en torno a una hora."
 			},
 			{
 				"q": "¿Qué es lo más importante de Manresa?",
@@ -761,7 +779,7 @@
 			{
 				"title": "Volver a casa desde Manresa",
 				"paragraphs": [
-					"Desde Manresa salen trenes hacia Barcelona tanto de FGC como de Renfe. La línea R5 de FGC sale de Manresa-Baixador, cerca de QEhome, y llega a Barcelona-Plaça Espanya. Las líneas R4 y R12 de Renfe salen de la estación de Manresa, en la parte baja de la ciudad; la R12 también conecta con Lleida.",
+					"Desde Manresa salen trenes hacia Barcelona tanto de FGC como de Renfe. La línea R5 de FGC sale de Manresa-Baixador, cerca de QEhome, y llega a Barcelona-Plaça Espanya. La R4 de Rodalies sale de la estación de Manresa, en la parte baja de la ciudad, igual que la RL4, que conecta con Lleida.",
 					"Para coger un avión en Barcelona-El Prat hay que enlazar en Barcelona. Si alguien viene a recogerte en coche, puede aparcar en la plaza privada del edificio."
 				]
 			},
@@ -1354,6 +1372,20 @@
 				]
 			},
 			{
+				"id": "combinar",
+				"title": "Centro, parking y entrada autónoma en el mismo apartamento",
+				"paragraphs": [
+					"QEhome reúne las tres cosas. Esto es lo que permite cada combinación:"
+				],
+				"items": [
+					"Centro y parking: dejas el coche en el edificio y vas a pie a FGC (6 minutos), a UManresa (8 minutos) o a la Plaça Major (20 minutos).",
+					"Parking y llegada de noche: el acceso es con mando y la entrada es autónoma, así que puedes llegar tarde.",
+					"Parking y ascensor: subes directo de la plaza al piso, práctico con maletas, sillita o material de trabajo.",
+					"Parking y hospital: el Hospital Sant Joan de Déu está a unos 7 minutos en coche y, al volver, tienes sitio. Más en [[alojamiento cerca del hospital|alojamiento-hospital-manresa]].",
+					"Parking y fiestas: en la [[Fira de l'Aixada|festa-de-la-llum-aixada-manresa]] se cortan calles del centro y tener plaza evita buscar sitio."
+				]
+			},
+			{
 				"id": "como-llegar",
 				"title": "Cómo llegar a Manresa en coche",
 				"paragraphs": [
@@ -1366,7 +1398,11 @@
 					"Desde Girona (unos 120 km, alrededor de 1 h 30 min): Eix Transversal (C-25) pasando por Vic.",
 					"Desde Vic (unos 50 km, unos 40 min): Eix Transversal (C-25).",
 					"Desde Berga y el Pirineo: C-16 en dirección sur, unos 50 km desde Berga."
-				]
+				],
+				"link": {
+					"label": "Llegar desde Barcelona",
+					"slug": "como-llegar-manresa-desde-barcelona"
+				}
 			},
 			{
 				"id": "coche-electrico",
@@ -1520,6 +1556,19 @@
 							"Llegáis con más flexibilidad, sin depender de horarios de recepción."
 						]
 					}
+				]
+			},
+			{
+				"id": "centro-familias",
+				"title": "Apartamento familiar en el centro, con parking y ascensor",
+				"paragraphs": [
+					"Con niños, lo que más se nota es el trayecto del coche a casa. Aquí aparcáis dentro del edificio y subís en ascensor al piso."
+				],
+				"items": [
+					"Dos dormitorios: los niños pueden dormir aparte y los adultos seguir en el salón.",
+					"Cocina: desayunos y cenas a la hora que os vaya bien.",
+					"A pie: UManresa a 8 minutos, FGC a 6 y la Plaça Major a unos 20.",
+					"En coche: Montserrat, Cardona y Món Sant Benet a menos de 40 minutos."
 				]
 			},
 			{
@@ -1933,6 +1982,20 @@
 				]
 			},
 			{
+				"id": "semanas",
+				"title": "Estancias de trabajo de varios días, con parking",
+				"paragraphs": [
+					"Para una obra, una auditoría o una puesta en marcha de varios días, esto es lo que ofrece el apartamento:"
+				],
+				"items": [
+					"Dos compañeros: un dormitorio para cada uno, con cocina y salón compartidos.",
+					"Cerca de los polígonos: Els Dolors a unos 7 minutos y Bufalvent a unos 10, en coche.",
+					"Turnos y guardias: entrada autónoma y parking con mando a cualquier hora.",
+					"Sin coche: FGC Manresa-Baixador a 6 minutos a pie, con trenes a Barcelona. Los detalles, en [[cómo llegar desde Barcelona|como-llegar-manresa-desde-barcelona]].",
+					"Cenar en casa: cocina completa para no depender de restaurantes toda la semana."
+				]
+			},
+			{
 				"title": "Lo que necesita una estancia de trabajo",
 				"paragraphs": [
 					"Después de la jornada importa poder descansar bien, cenar sin depender de restaurantes y preparar el día siguiente. Si viajáis dos personas, cada una tiene su propio dormitorio."
@@ -2223,7 +2286,11 @@
 		"reviewed": "Última revisión: septiembre de 2026",
 		"tipLabel": "Consejo de QEhome",
 		"beforeLeaveTitle": "Antes de salir",
-		"readingTime": "{n} min de lectura"
+		"readingTime": "{n} min de lectura",
+		"stayTitle": "Dónde dormir en Manresa",
+		"stayText": "QEhome es un apartamento turístico de dos dormitorios en Carrer Doctor Esteve, a 6 minutos a pie de la estación FGC Manresa-Baixador. Tiene cocina, entrada autónoma y plaza de parking incluida en el mismo edificio. 9,7/10 en Booking.",
+		"stayCta": "Ver el apartamento",
+		"photoBy": "Foto:"
 	},
 	"bookingCtas": {
 		"bookingLabel": "Reservar en Booking",
@@ -2247,7 +2314,7 @@
 			},
 			{
 				"title": "En tren",
-				"text": "FGC R5 desde Barcelona-Plaça Espanya hasta Manresa-Baixador, la parada más cercana. Renfe R4 y R12 llegan a la estación de Manresa."
+				"text": "FGC R5 desde Barcelona-Plaça Espanya hasta Manresa-Baixador, la parada más cercana. Las líneas R4 y RL4 de Renfe llegan a la estación de Manresa."
 			},
 			{
 				"title": "Excursiones",
@@ -2282,5 +2349,322 @@
 			}
 		],
 		"note": "Tiempos calculados con rutas de OpenStreetMap; pueden variar según el tráfico y el ritmo."
+	},
+	"llumPage": {
+		"h1": "Festa de la Llum y Fira de l'Aixada de Manresa 2027",
+		"heroSubtitle": "Fechas, historia y consejos para vivir las fiestas de febrero en Manresa: la luz de 1345, el mercado medieval y la caminata por la Séquia.",
+		"ctaLabel": "Consultar disponibilidad",
+		"breadcrumbHome": "Inicio",
+		"breadcrumbCurrent": "Festa de la Llum y Aixada",
+		"keyFacts": {
+			"title": "En resumen",
+			"items": [
+				{
+					"label": "Festa de la Llum",
+					"value": "21 de febrero, cada año"
+				},
+				{
+					"label": "Fira de l'Aixada 2027",
+					"value": "27 y 28 de febrero"
+				},
+				{
+					"label": "Transéquia 2027",
+					"value": "14 de marzo"
+				},
+				{
+					"label": "Dónde",
+					"value": "Centro histórico de Manresa"
+				}
+			]
+		},
+		"sections": [
+			{
+				"id": "fechas",
+				"title": "Fechas de las fiestas en 2027",
+				"paragraphs": [
+					"Manresa concentra sus fiestas tradicionales entre febrero y mediados de marzo. El 21 de febrero de 2027 cae en domingo y la Fira de l'Aixada se celebra el fin de semana siguiente."
+				],
+				"items": [
+					"Festa de la Llum: domingo 21 de febrero de 2027, con actos también la víspera.",
+					"Fira de l'Aixada: sábado 27 y domingo 28 de febrero de 2027. Es la 30.ª edición.",
+					"Transéquia: domingo 14 de marzo de 2027."
+				],
+				"tip": "El programa completo de 2027 todavía no estaba publicado cuando revisamos esta guía. Antes de venir, mirad aixada.cat y la web del Ayuntamiento."
+			},
+			{
+				"id": "historia",
+				"title": "La leyenda de la luz de 1345",
+				"paragraphs": [
+					"En el siglo XIV Manresa necesitaba agua. En 1339 el rey autorizó construir la Séquia, un canal para traerla desde el Llobregat. El obispo de Vic, Galceran Sacosta, se opuso a que cruzara sus tierras de Sallent y la obra quedó parada.",
+					"La tradición cuenta que el 21 de febrero de 1345 una luz misteriosa llegó desde Montserrat hasta la iglesia del Carme, y que aquel hecho ayudó a resolver el conflicto. Lo que consta documentado es la concordia que se firmó en noviembre de ese mismo año con el obispo siguiente, Miquel Ricomà.",
+					"El canal se terminó en 1383. Recorre unos 26 km entre Balsareny y Manresa y todavía se puede seguir a pie."
+				]
+			},
+			{
+				"id": "actos",
+				"title": "Qué se hace en la Festa de la Llum",
+				"paragraphs": [
+					"Los horarios cambian cada año, pero hay actos que se repiten. Estos formaban parte del programa de 2025:"
+				],
+				"items": [
+					"20 de febrero: bajada del agua desde el Parc de l'Agulla, encendido de velas en la plaza Sant Domènec y representación del pacto de la concordia.",
+					"21 de febrero: comitiva y misa en la iglesia del Carme, castellers, tronada en la Plaça Major, gigantes y sardanas."
+				]
+			},
+			{
+				"id": "aixada",
+				"title": "La Fira de l'Aixada, el mercado medieval",
+				"paragraphs": [
+					"Durante un fin de semana el centro histórico se ambienta en el siglo XIV. Hay paradas de artesanos, demostraciones de oficios, teatro y danza en la calle.",
+					"En 2026 el mercado abrió de 10:00 a 20:30 y el acto central, L'inici de tot, se representó a las 12:30 en la Plaça Major. Sirve como referencia; los horarios de 2027 se publicarán en el programa oficial.",
+					"Si es vuestra primera visita a la ciudad, podéis combinar la feria con lo que explicamos en [[qué ver en Manresa|que-ver-manresa]]: La Seu y la Plaça Major quedan dentro del recorrido habitual."
+				]
+			},
+			{
+				"id": "transequia",
+				"title": "La Transéquia: caminar junto al canal",
+				"paragraphs": [
+					"La Transéquia es una marcha popular que se hace desde 1985 siguiendo la Séquia hasta el Parc de l'Agulla, en Manresa.",
+					"En 2026 hubo recorridos a pie de 24, 18 y 10 km, con salida en Balsareny, Sallent y Santpedor. También se puede hacer corriendo o en bicicleta. Las inscripciones se hacen en transequia.cat."
+				]
+			},
+			{
+				"id": "aparcar",
+				"title": "Cómo llegar y dónde aparcar durante la Aixada",
+				"paragraphs": [
+					"El fin de semana de la feria se cortan calles del centro y aparcar en la calle se complica. En 2025 los cortes afectaron a más de 25 calles, de viernes a domingo.",
+					"En tren, la parada más cercana al apartamento es Manresa-Baixador, de FGC. Tenéis los detalles en la guía para [[llegar a Manresa desde Barcelona|como-llegar-manresa-desde-barcelona]].",
+					"Si venís en coche y dormís en QEhome, la [[plaza de parking del edificio|apartamento-parking-manresa]] está incluida. La Plaça Major queda a unos 20 minutos a pie. Consultad los cortes publicados por el Ayuntamiento antes de entrar en la ciudad."
+				],
+				"tip": "El sábado de feria, llegad con margen: la entrada al apartamento es a partir de las 15:00 y los cortes pueden cambiar el recorrido habitual hasta el edificio."
+			}
+		],
+		"toc": [
+			{
+				"id": "fechas",
+				"label": "Fechas de 2027"
+			},
+			{
+				"id": "historia",
+				"label": "La leyenda de la luz"
+			},
+			{
+				"id": "actos",
+				"label": "Actos tradicionales"
+			},
+			{
+				"id": "aixada",
+				"label": "La Fira de l'Aixada"
+			},
+			{
+				"id": "transequia",
+				"label": "La Transéquia"
+			},
+			{
+				"id": "aparcar",
+				"label": "Llegar y aparcar"
+			}
+		],
+		"availabilityNote": "Consulta disponibilidad para tus fechas",
+		"apartmentTitle": "¿Venís a la Festa de la Llum o a la Aixada?",
+		"apartmentText": "Dos dormitorios, cocina, entrada autónoma y plaza de parking en el edificio, a unos 20 minutos a pie de la Plaça Major. 9,7/10 en Booking.",
+		"backHome": "Ver el apartamento",
+		"relatedTitle": "Continúa descubriendo el Bages",
+		"relatedKeys": [
+			"queVer",
+			"llegar",
+			"parking",
+			"familias"
+		],
+		"reviewedLabel": "Última revisión: diciembre de 2026",
+		"showAboutGuide": true,
+		"faqsTitle": "Preguntas frecuentes",
+		"faqs": [
+			{
+				"q": "¿Cuándo es la Fira de l'Aixada 2027?",
+				"a": "El sábado 27 y el domingo 28 de febrero de 2027, según la web oficial de la feria."
+			},
+			{
+				"q": "¿Qué se celebra el 21 de febrero en Manresa?",
+				"a": "La Festa de la Llum, que recuerda la luz que, según la tradición, llegó desde Montserrat a la iglesia del Carme en 1345, durante el conflicto por la construcción de la Séquia."
+			},
+			{
+				"q": "¿La Festa de la Llum y la Aixada son lo mismo?",
+				"a": "No. La Festa de la Llum es el 21 de febrero y la Aixada es el mercado medieval del fin de semana posterior. Las dos forman parte del mismo calendario de fiestas."
+			},
+			{
+				"q": "¿Se puede aparcar en el centro durante la feria?",
+				"a": "Es difícil, porque se cortan muchas calles. Los huéspedes de QEhome tienen una plaza privada en el edificio, a unos 20 minutos a pie de la Plaça Major."
+			}
+		]
+	},
+	"llegarPage": {
+		"h1": "Cómo llegar a Manresa desde Barcelona: tren, bus y coche",
+		"heroSubtitle": "Duración, estaciones, precios y peajes para ir de Barcelona a Manresa, y qué opción conviene según dónde salgas.",
+		"ctaLabel": "Consultar disponibilidad",
+		"breadcrumbHome": "Inicio",
+		"breadcrumbCurrent": "Llegar desde Barcelona",
+		"keyFacts": {
+			"title": "En resumen",
+			"items": [
+				{
+					"label": "Tren FGC",
+					"value": "Cerca de 1 h 30 desde Plaça Espanya"
+				},
+				{
+					"label": "Tren R4",
+					"value": "Cerca de 1 h 30 desde Sants"
+				},
+				{
+					"label": "Autobús e22",
+					"value": "1 h 20 desde Gran Via"
+				},
+				{
+					"label": "Coche",
+					"value": "Unos 60 km, alrededor de 1 h"
+				}
+			]
+		},
+		"sections": [
+			{
+				"id": "opciones",
+				"title": "Qué opción conviene más",
+				"paragraphs": [
+					"Las tres opciones tardan algo parecido. La diferencia está en dónde empieza y dónde acaba cada una."
+				],
+				"items": [
+					"Desde Plaça Espanya: tren FGC hasta Manresa-Baixador, la estación más cercana a QEhome.",
+					"Desde Sants, Plaça Catalunya o Arc de Triomf: tren R4 de Rodalies hasta la estación de Manresa.",
+					"Desde Maria Cristina o Zona Universitària: autobús e22.",
+					"Con niños, equipaje o excursiones previstas: coche, sobre todo si el alojamiento tiene plaza."
+				]
+			},
+			{
+				"id": "fgc",
+				"title": "En tren con FGC (R5 y R50)",
+				"paragraphs": [
+					"Las líneas R5 y R50 salen de Barcelona-Plaça Espanya y tardan alrededor de 1 h 25 min hasta Manresa-Baixador. En día laborable hay un tren cada 20 a 60 minutos, y en fin de semana aproximadamente uno cada hora.",
+					"En Manresa el tren para en tres estaciones, por este orden: Viladordis, Alta y Baixador. Para ir a QEhome hay que bajar en la última, Manresa-Baixador, a 6 minutos a pie."
+				],
+				"tip": "Manresa está en la zona 6 de transporte. En 2026 el billete sencillo de 6 zonas costaba 10,25 €. Las tarifas suben el 1 de enero de 2027, así que comprueba el precio en fgc.cat."
+			},
+			{
+				"id": "rodalies",
+				"title": "En tren con Rodalies (R4)",
+				"paragraphs": [
+					"La R4 pasa por Barcelona-Sants, Plaça Catalunya y Arc de Triomf. Tarda entre 1 h 25 y 1 h 30 desde Sants, con un tren cada 30 minutos aproximadamente en laborables y cada hora en fin de semana.",
+					"Llega a la estación de Manresa, en la parte baja de la ciudad, junto al río. No es la misma que Manresa-Baixador: hasta el apartamento es mejor tomar un taxi o contar con un paseo largo.",
+					"La antigua R12 ya no circula. Desde diciembre de 2024 la sustituye la RL4, que une Lleida con Terrassa pasando por Manresa. La línea ha tenido obras y cortes en 2026; consulta los avisos de Rodalies el día del viaje."
+				]
+			},
+			{
+				"id": "bus",
+				"title": "En autobús (línea e22)",
+				"paragraphs": [
+					"La línea exprés e22, de Monbus, sale de Gran Via y para en Maria Cristina, Palau Reial y Zona Universitària. Tarda alrededor de 1 h 20 min desde Gran Via y 1 h 10 min desde Maria Cristina.",
+					"En Manresa para en Plaça Valldaura y en la estación de autobuses. En laborables hay salidas cada 30 a 60 minutos. En fin de semana el servicio es mucho menor, así que conviene mirar el horario antes."
+				]
+			},
+			{
+				"id": "coche",
+				"title": "En coche: C-16 o C-55",
+				"paragraphs": [
+					"La ruta más directa es la C-16 por los Túnels de Vallvidrera y Terrassa. Es de pago. La alternativa sin peaje es la A-2 y la C-55 por Martorell y Abrera, con más tráfico. En los dos casos, calcula alrededor de 1 hora sin retenciones.",
+					"Precios para turismo en 2027, sin descuentos:"
+				],
+				"items": [
+					"Túnels de Vallvidrera: 4,92 €, o 5,54 € en hora punta",
+					"Les Fonts, entre Sant Cugat y Terrassa: 3,34 €",
+					"Terrassa a Manresa: 10,21 €"
+				],
+				"tip": "En Manresa hay una zona de bajas emisiones en el casco antiguo, en laborables de 7:00 a 20:00. Solo restringe los vehículos sin etiqueta ambiental y hasta 2028 las sanciones se limitan a episodios de contaminación. Si tu coche no tiene etiqueta o es extranjero, consulta la web del Ayuntamiento.",
+				"link": {
+					"label": "Parking privado y cargador en QEhome",
+					"slug": "apartamento-parking-manresa"
+				}
+			},
+			{
+				"id": "aeropuerto",
+				"title": "Desde el aeropuerto de Barcelona-El Prat",
+				"paragraphs": [
+					"No hemos encontrado ningún autobús directo entre el aeropuerto y Manresa. Hay dos combinaciones sencillas:"
+				],
+				"items": [
+					"Metro y tren: L9 Sud hasta Europa | Fira y, allí, FGC R5 o R50 hasta Manresa-Baixador.",
+					"Aerobús y tren: Aerobús hasta Plaça Espanya y, allí, FGC R5 o R50.",
+					"Coche: alrededor de 1 h, enlazando con la C-16 o con la A-2 y la C-55."
+				]
+			},
+			{
+				"id": "llegada",
+				"title": "Cuando llegues a Manresa",
+				"paragraphs": [
+					"Si te alojas en QEhome, la entrada es autónoma a partir de las 15:00 y recibes las instrucciones antes del viaje. No importa si el tren llega tarde.",
+					"Para organizar la visita, tienes la guía de [[qué ver en Manresa|que-ver-manresa]]. Y si sigues hacia la montaña, la de [[visitar Montserrat desde Manresa|visitar-montserrat-desde-manresa]]: la R5 de FGC también para en Monistrol de Montserrat."
+				]
+			}
+		],
+		"toc": [
+			{
+				"id": "opciones",
+				"label": "Qué opción elegir"
+			},
+			{
+				"id": "fgc",
+				"label": "Tren FGC"
+			},
+			{
+				"id": "rodalies",
+				"label": "Tren R4"
+			},
+			{
+				"id": "bus",
+				"label": "Autobús"
+			},
+			{
+				"id": "coche",
+				"label": "Coche y peajes"
+			},
+			{
+				"id": "aeropuerto",
+				"label": "Desde el aeropuerto"
+			},
+			{
+				"id": "llegada",
+				"label": "Al llegar"
+			}
+		],
+		"availabilityNote": "Consulta disponibilidad para tus fechas",
+		"apartmentTitle": "Tu apartamento al llegar a Manresa",
+		"apartmentText": "Dos dormitorios a 6 minutos a pie de Manresa-Baixador, con entrada autónoma, cocina y parking privado incluido. 9,7/10 en Booking.",
+		"backHome": "Ver el apartamento",
+		"relatedTitle": "Continúa descubriendo el Bages",
+		"relatedKeys": [
+			"parking",
+			"queVer",
+			"montserrat",
+			"llum"
+		],
+		"reviewedLabel": "Última revisión: diciembre de 2026",
+		"showAboutGuide": true,
+		"faqsTitle": "Preguntas frecuentes",
+		"faqs": [
+			{
+				"q": "¿Cuánto se tarda en tren de Barcelona a Manresa?",
+				"a": "Alrededor de 1 h 30 min, tanto con FGC desde Plaça Espanya como con la R4 desde Sants."
+			},
+			{
+				"q": "¿En qué estación de Manresa hay que bajar?",
+				"a": "Para QEhome, en Manresa-Baixador, la última parada de FGC en la ciudad. Está a 6 minutos a pie del apartamento."
+			},
+			{
+				"q": "¿La C-16 de Barcelona a Manresa es de pago?",
+				"a": "Sí. Hay peaje en los Túnels de Vallvidrera, en Les Fonts y entre Terrassa y Manresa. La alternativa sin peaje es la A-2 y la C-55."
+			},
+			{
+				"q": "¿Hay autobús directo del aeropuerto a Manresa?",
+				"a": "No hemos encontrado ninguno. Lo más sencillo es ir en metro L9 Sud hasta Europa | Fira y tomar allí la R5 o la R50 de FGC."
+			}
+		]
 	}
 }

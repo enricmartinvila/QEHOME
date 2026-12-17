@@ -2,6 +2,7 @@
 import Seo from "../components/Seo.astro"
 import Header from "../components/Header.astro"
 import Footer from "../components/Footer.astro"
+import Analytics from "../components/Analytics.astro"
 import MobileBar from "../components/MobileBar.astro"
 import { HTML_LANG, type Lang } from "../constants/site"
 import "../styles/global.css"
@@ -65,5 +66,6 @@ const {
 		</main>
 		<Footer />
 		{mobileBar && <MobileBar lang={lang} />}
+		<Analytics />
 	</body>
 </html>

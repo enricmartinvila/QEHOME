@@ -1,57 +1,33 @@
-import { writeFileSync } from "node:fs"
+import { readFileSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 
 const SITE_URL = "https://qehomemanresa.com"
 const LANGS = ["ca", "es", "en"]
-const LANDING_SLUGS = [
-	"apartamento-parking-manresa",
-	"alojamiento-umanresa",
-	"que-ver-manresa",
-	"alojamiento-camino-ignaciano-manresa",
-	"visitar-montserrat-desde-manresa",
-	"enoturismo-pla-de-bages",
-	"apartamento-familias-manresa",
-	"alojamiento-hospital-manresa",
-	"apartamento-trabajo-manresa",
-	"visitar-cardona-desde-manresa",
-]
-
-/** Keep in sync with src/constants/sitemap.ts */
-const SITEMAP_LASTMOD = {
-	home: "2026-11-23",
-	"apartamento-parking-manresa": "2026-11-23",
-	"alojamiento-umanresa": "2026-11-23",
-	"que-ver-manresa": "2026-11-23",
-	"alojamiento-camino-ignaciano-manresa": "2026-11-23",
-	"visitar-montserrat-desde-manresa": "2026-11-23",
-	"enoturismo-pla-de-bages": "2026-11-23",
-	"apartamento-familias-manresa": "2026-11-23",
-	"alojamiento-hospital-manresa": "2026-11-23",
-	"apartamento-trabajo-manresa": "2026-11-23",
-	"visitar-cardona-desde-manresa": "2026-11-23",
-}
-
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 const out = join(root, "public", "sitemap.xml")
+/** Slug per language and editorial lastmod. Update lastmod when content is actually reviewed. */
+const PAGES = JSON.parse(readFileSync(join(root, "src", "constants", "pages.json"), "utf8"))
 
-function alternateLinks(pathAfterLang) {
-	const suffix = pathAfterLang ? `${pathAfterLang}/` : ""
+function pageUrl(lang, page) {
+	const slug = PAGES[page]?.[lang] ?? page
+	return `${SITE_URL}/${lang}/${slug ? `${slug}/` : ""}`
+}
+
+function alternateLinks(page) {
 	return [
 		...LANGS.map(
 			(l) =>
-				`    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE_URL}/${l}/${suffix}" />`,
+				`    <xhtml:link rel="alternate" hreflang="${l}" href="${pageUrl(l, page)}" />`,
 		),
-		`    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/es/${suffix}" />`,
+		`    <xhtml:link rel="alternate" hreflang="x-default" href="${pageUrl("es", page)}" />`,
 	].join("\n")
 }
 
-function urlEntry(lang, pathAfterLang, lastmod, priority) {
-	const suffix = pathAfterLang ? `${pathAfterLang}/` : ""
-	const loc = `${SITE_URL}/${lang}/${suffix}`
+function urlEntry(lang, page, lastmod, priority) {
 	return `  <url>
-    <loc>${loc}</loc>
-${alternateLinks(pathAfterLang)}
+    <loc>${pageUrl(lang, page)}</loc>
+${alternateLinks(page)}
     <lastmod>${lastmod}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>${priority}</priority>
@@ -60,15 +36,8 @@ ${alternateLinks(pathAfterLang)}
 
 const entries = []
 
-for (const lang of LANGS) {
-	entries.push(urlEntry(lang, "", SITEMAP_LASTMOD.home, "1.0"))
-}
-
-for (const slug of LANDING_SLUGS) {
-	const lastmod = SITEMAP_LASTMOD[slug]
-	for (const lang of LANGS) {
-		entries.push(urlEntry(lang, slug, lastmod, "0.9"))
-	}
+for (const [page, { lastmod }] of Object.entries(PAGES)) {
+	for (const lang of LANGS) entries.push(urlEntry(lang, page, lastmod, page ? "0.9" : "1.0"))
 }
 
 // Only exists once direct booking is switched on.

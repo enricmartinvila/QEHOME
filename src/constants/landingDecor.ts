@@ -1,4 +1,5 @@
 import type { IconName } from "../components/landing/icons"
+import type { PlacePhotoKey } from "./placePhotos"
 
 export type IllustrationVariant = "montserrat" | "vineyard" | "city" | "cardona"
 
@@ -7,6 +8,8 @@ export interface SectionDecor {
 	/** Apartment photo shown as a banner at the top of the section */
 	image?: string
 	imageAltKey?: "menjador12" | "menjador11" | "hab2" | "hab3" | "cuina2" | "lavabo1"
+	/** Photo of the place per subsection, by position */
+	subPhotos?: Partial<Record<number, PlacePhotoKey>>
 	/** "timeline" renders subsections (or labelled items) as consecutive steps */
 	variant?: "timeline"
 }
@@ -32,6 +35,7 @@ export const LANDING_DECOR: Record<string, LandingDecor> = {
 		sections: [
 			{ icon: "key" },
 			{ icon: "pin" },
+			{ icon: "key" },
 			{ icon: "map" },
 			{ icon: "bolt" },
 			{ icon: "mountain" },
@@ -69,7 +73,7 @@ export const LANDING_DECOR: Record<string, LandingDecor> = {
 		illustration: "city",
 		keyFactIcons: ["landmark", "calendar", "pin", "sparkles"],
 		sections: [
-			{ icon: "landmark" },
+			{ icon: "landmark", subPhotos: { 0: "seu", 1: "cova", 2: "placaMajor", 5: "pontVell" } },
 			{ icon: "clock" },
 			{ icon: "sun", variant: "timeline" },
 			{ icon: "calendar" },
@@ -118,6 +122,7 @@ export const LANDING_DECOR: Record<string, LandingDecor> = {
 			{ icon: "users", ...photo("hab3") },
 			{ icon: "home", ...photo("menjador12") },
 			{ icon: "car" },
+			{ icon: "car" },
 			{ icon: "map" },
 			{ icon: "smile" },
 			{ icon: "heart" },
@@ -142,6 +147,7 @@ export const LANDING_DECOR: Record<string, LandingDecor> = {
 		sections: [
 			{ icon: "briefcase" },
 			{ icon: "route" },
+			{ icon: "calendar" },
 			{ icon: "home", ...photo("menjador11") },
 			{ icon: "clock" },
 			{ icon: "bolt" },
@@ -160,6 +166,31 @@ export const LANDING_DECOR: Record<string, LandingDecor> = {
 			{ icon: "sun", variant: "timeline" },
 			{ icon: "smile" },
 			{ icon: "bulb" },
+		],
+	},
+	llum: {
+		illustration: "city",
+		keyFactIcons: ["sparkles", "landmark", "route", "pin"],
+		sections: [
+			{ icon: "calendar" },
+			{ icon: "landmark" },
+			{ icon: "sparkles", variant: "timeline" },
+			{ icon: "music" },
+			{ icon: "route" },
+			{ icon: "car" },
+		],
+	},
+	llegar: {
+		illustration: "city",
+		keyFactIcons: ["train", "train", "route", "car"],
+		sections: [
+			{ icon: "map" },
+			{ icon: "train" },
+			{ icon: "train" },
+			{ icon: "route" },
+			{ icon: "car" },
+			{ icon: "pin" },
+			{ icon: "key" },
 		],
 	},
 }

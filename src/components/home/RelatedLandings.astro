@@ -5,6 +5,7 @@ import {
 	PARKING_LANDING,
 	TOPIC_LANDINGS_CONFIG,
 } from "../../constants/landings"
+import { apartmentPhotoAlt } from "../../constants/placePhotos"
 import { getLandingDecor } from "../../constants/landingDecor"
 import LandingIllustration from "../landing/LandingIllustration.astro"
 import Icon from "../landing/Icon.astro"
@@ -54,7 +55,7 @@ const heading = title || t.relatedLandings.title
 								) : (
 									<img
 										src={landing.heroImage}
-										alt=""
+										alt={apartmentPhotoAlt(lang, landing.heroImage)}
 										class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
 										loading="lazy"
 										decoding="async"

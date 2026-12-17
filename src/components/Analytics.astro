@@ -1,0 +1,35 @@
+---
+/**
+ * Vercel Web Analytics (no cookies). The free plan does not record custom events,
+ * so each contact or booking click is sent as a virtual page:
+ * /clic/<channel>/<page where it happened>.
+ */
+---
+
+<script is:inline>
+	window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments) }
+</script>
+{import.meta.env.PROD && <script is:inline defer src="/_vercel/insights/script.js"></script>}
+<script>
+	const channels: [RegExp, string][] = [
+		[/^tel:/, "telefono"],
+		[/^mailto:/, "correo"],
+		[/^https:\/\/wa\.me\//, "whatsapp"],
+		[/^https:\/\/www\.booking\.com\//, "booking"],
+		[/^https:\/\/www\.airbnb\./, "airbnb"],
+		[/#contacto$/, "disponibilidad"],
+	]
+	const track = (e: MouseEvent) => {
+		// auxclick also fires on right click; only the middle button opens the link
+		if (e.type === "auxclick" && e.button !== 1) return
+		const link = (e.target as Element).closest?.<HTMLAnchorElement>("a[href]")
+		const channel = link && channels.find(([re]) => re.test(link.href))?.[1]
+		if (!channel) return
+		;(window as unknown as { va: (event: string, data: object) => void }).va("pageview", {
+			route: `/clic/${channel}`,
+			path: `/clic/${channel}${location.pathname}`,
+		})
+	}
+	document.addEventListener("click", track)
+	document.addEventListener("auxclick", track)
+</script>

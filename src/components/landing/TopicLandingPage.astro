@@ -13,6 +13,7 @@ import KeyFacts from "./KeyFacts.astro"
 import ApartmentPromo from "./ApartmentPromo.astro"
 import RevealScript from "./RevealScript.astro"
 import Icon from "./Icon.astro"
+import StayCard from "./StayCard.astro"
 import LocationCard from "./LocationCard.astro"
 
 interface Props {
@@ -124,7 +125,9 @@ const meta = toc ? [guideUi.readingTime.replace("{n}", String(readingMinutes))] 
 				)
 			}
 
-			<LandingSections lang={lang} sections={page.sections} decor={decor.sections} />
+			<LandingSections lang={lang} sections={page.sections} decor={decor.sections} slotAfter={2}>
+				{decor.illustration && <StayCard lang={lang} />}
+			</LandingSections>
 
 			{decor.location && <LocationCard lang={lang} />}
 

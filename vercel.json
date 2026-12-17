@@ -39,7 +39,7 @@
 		{
 			"source": "/",
 			"destination": "/es/",
-			"permanent": false
+			"permanent": true
 		},
 		{
 			"source": "/apartamento-parking-manresa",
@@ -139,6 +139,226 @@
 		{
 			"source": "/visitar-cardona-desde-manresa/",
 			"destination": "/es/visitar-cardona-desde-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/apartamento-parking-manresa",
+			"destination": "/ca/apartament-parquing-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/apartamento-parking-manresa/",
+			"destination": "/ca/apartament-parquing-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/apartamento-parking-manresa",
+			"destination": "/en/apartment-with-parking-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/apartamento-parking-manresa/",
+			"destination": "/en/apartment-with-parking-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/alojamiento-umanresa",
+			"destination": "/ca/allotjament-umanresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/alojamiento-umanresa/",
+			"destination": "/ca/allotjament-umanresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/alojamiento-umanresa",
+			"destination": "/en/accommodation-near-umanresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/alojamiento-umanresa/",
+			"destination": "/en/accommodation-near-umanresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/que-ver-manresa",
+			"destination": "/ca/que-veure-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/que-ver-manresa/",
+			"destination": "/ca/que-veure-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/que-ver-manresa",
+			"destination": "/en/what-to-see-in-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/que-ver-manresa/",
+			"destination": "/en/what-to-see-in-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/alojamiento-camino-ignaciano-manresa",
+			"destination": "/ca/allotjament-cami-ignasia-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/alojamiento-camino-ignaciano-manresa/",
+			"destination": "/ca/allotjament-cami-ignasia-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/alojamiento-camino-ignaciano-manresa",
+			"destination": "/en/ignatian-way-accommodation-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/alojamiento-camino-ignaciano-manresa/",
+			"destination": "/en/ignatian-way-accommodation-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/visitar-montserrat-desde-manresa",
+			"destination": "/ca/visitar-montserrat-des-de-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/visitar-montserrat-desde-manresa/",
+			"destination": "/ca/visitar-montserrat-des-de-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/visitar-montserrat-desde-manresa",
+			"destination": "/en/visit-montserrat-from-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/visitar-montserrat-desde-manresa/",
+			"destination": "/en/visit-montserrat-from-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/enoturismo-pla-de-bages",
+			"destination": "/ca/enoturisme-pla-de-bages/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/enoturismo-pla-de-bages/",
+			"destination": "/ca/enoturisme-pla-de-bages/",
+			"permanent": true
+		},
+		{
+			"source": "/en/enoturismo-pla-de-bages",
+			"destination": "/en/wine-tourism-pla-de-bages/",
+			"permanent": true
+		},
+		{
+			"source": "/en/enoturismo-pla-de-bages/",
+			"destination": "/en/wine-tourism-pla-de-bages/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/apartamento-familias-manresa",
+			"destination": "/ca/apartament-families-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/apartamento-familias-manresa/",
+			"destination": "/ca/apartament-families-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/apartamento-familias-manresa",
+			"destination": "/en/family-apartment-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/apartamento-familias-manresa/",
+			"destination": "/en/family-apartment-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/alojamiento-hospital-manresa",
+			"destination": "/ca/allotjament-hospital-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/alojamiento-hospital-manresa/",
+			"destination": "/ca/allotjament-hospital-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/alojamiento-hospital-manresa",
+			"destination": "/en/accommodation-near-manresa-hospital/",
+			"permanent": true
+		},
+		{
+			"source": "/en/alojamiento-hospital-manresa/",
+			"destination": "/en/accommodation-near-manresa-hospital/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/apartamento-trabajo-manresa",
+			"destination": "/ca/apartament-feina-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/apartamento-trabajo-manresa/",
+			"destination": "/ca/apartament-feina-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/apartamento-trabajo-manresa",
+			"destination": "/en/work-stays-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/apartamento-trabajo-manresa/",
+			"destination": "/en/work-stays-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/visitar-cardona-desde-manresa",
+			"destination": "/ca/visitar-cardona-des-de-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/ca/visitar-cardona-desde-manresa/",
+			"destination": "/ca/visitar-cardona-des-de-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/visitar-cardona-desde-manresa",
+			"destination": "/en/visit-cardona-from-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/en/visitar-cardona-desde-manresa/",
+			"destination": "/en/visit-cardona-from-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/festa-de-la-llum-aixada-manresa",
+			"destination": "/es/festa-de-la-llum-aixada-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/festa-de-la-llum-aixada-manresa/",
+			"destination": "/es/festa-de-la-llum-aixada-manresa/",
+			"permanent": true
+		},
+		{
+			"source": "/como-llegar-manresa-desde-barcelona",
+			"destination": "/es/como-llegar-manresa-desde-barcelona/",
+			"permanent": true
+		},
+		{
+			"source": "/como-llegar-manresa-desde-barcelona/",
+			"destination": "/es/como-llegar-manresa-desde-barcelona/",
 			"permanent": true
 		}
 	]

@@ -1,3 +1,5 @@
+import pages from "./pages.json"
+
 export const SITE_URL = "https://qehomemanresa.com"
 
 export const LANGS = ["ca", "es", "en"] as const
@@ -16,32 +18,16 @@ export const OG_LOCALE: Record<Lang, string> = {
 	en: "en_GB",
 }
 
-export const LANDING_SLUGS = [
-	"apartamento-parking-manresa",
-	"alojamiento-umanresa",
-	"que-ver-manresa",
-	"alojamiento-camino-ignaciano-manresa",
-	"visitar-montserrat-desde-manresa",
-	"enoturismo-pla-de-bages",
-	"apartamento-familias-manresa",
-	"alojamiento-hospital-manresa",
-	"apartamento-trabajo-manresa",
-	"visitar-cardona-desde-manresa",
-] as const
+/** Pages are identified by their Spanish slug; pages.json holds the slug per language. */
+export function localizedSlug(lang: Lang, pageSlug: string) {
+	return (pages as Record<string, Record<Lang, string>>)[pageSlug]?.[lang] ?? pageSlug
+}
 
 export function localizedPath(lang: Lang, pathAfterLang = "") {
-	const suffix = pathAfterLang.replace(/^\//, "")
-	if (!suffix) return `/${lang}/`
-	return `/${lang}/${suffix.endsWith("/") ? suffix : `${suffix}/`}`
+	const slug = localizedSlug(lang, pathAfterLang.replace(/^\/|\/$/g, ""))
+	return slug ? `/${lang}/${slug}/` : `/${lang}/`
 }
 
 export function absoluteUrl(lang: Lang, pathAfterLang = "") {
 	return `${SITE_URL}${localizedPath(lang, pathAfterLang)}`
-}
-
-export function switchLangPath(pathname: string, newLang: Lang) {
-	const match = pathname.match(/^\/(ca|es|en)(\/.*)?$/)
-	if (!match) return localizedPath(newLang)
-	const rest = match[2] || "/"
-	return `/${newLang}${rest.endsWith("/") ? rest : `${rest}/`}`
 }

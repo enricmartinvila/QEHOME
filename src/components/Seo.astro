@@ -4,6 +4,7 @@ import {
 	LANGS,
 	DEFAULT_LANG,
 	OG_LOCALE,
+	absoluteUrl,
 	type Lang,
 } from "../constants/site"
 
@@ -29,18 +30,11 @@ const {
 	robots = "index,follow",
 } = Astro.props
 
-const suffix = pathAfterLang.replace(/^\//, "")
-const canonicalPath = suffix ? `/${lang}/${suffix}/` : `/${lang}/`
-const canonical = `${SITE_URL}${canonicalPath}`
+const canonical = absoluteUrl(lang, pathAfterLang)
 const ogImagePath = ogImageProp || "/images/hab3.webp"
 const ogImage = ogImagePath.startsWith("http")
 	? ogImagePath
 	: `${SITE_URL}${ogImagePath}`
-
-function hreflangPath(l: Lang) {
-	if (!suffix) return `${SITE_URL}/${l}/`
-	return `${SITE_URL}/${l}/${suffix}/`
-}
 
 const alternateLocales = LANGS.filter((l) => l !== lang)
 ---
@@ -51,10 +45,10 @@ const alternateLocales = LANGS.filter((l) => l !== lang)
 <link rel="canonical" href={canonical} />
 {
 	LANGS.map((l) => (
-		<link rel="alternate" hreflang={l} href={hreflangPath(l)} />
+		<link rel="alternate" hreflang={l} href={absoluteUrl(l, pathAfterLang)} />
 	))
 }
-<link rel="alternate" hreflang="x-default" href={hreflangPath(DEFAULT_LANG)} />
+<link rel="alternate" hreflang="x-default" href={absoluteUrl(DEFAULT_LANG, pathAfterLang)} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />

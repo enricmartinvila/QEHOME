@@ -1,0 +1,58 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro"
+import ParkingLandingPage from "../../../components/landing/ParkingLandingPage.astro"
+import TopicLandingPage from "../../../components/landing/TopicLandingPage.astro"
+import { getTranslations } from "../../../constants/i18n"
+import { GUIDE_REVIEWED_AT, guideLandingJsonLd, lodgingLandingJsonLd, parkingLandingJsonLd } from "../../../constants/pageSchema"
+import { LANGS, localizedSlug, type Lang } from "../../../constants/site"
+import { PARKING_LANDING, TOPIC_LANDINGS_CONFIG } from "../../../constants/landings"
+import { getLandingDecor } from "../../../constants/landingDecor"
+
+export function getStaticPaths() {
+	return LANGS.flatMap((lang) =>
+		[PARKING_LANDING, ...TOPIC_LANDINGS_CONFIG].map((landing) => ({
+			params: { lang, slug: localizedSlug(lang, landing.slug) },
+			props: { landing },
+		})),
+	)
+}
+
+const lang = Astro.params.lang as Lang
+const { landing } = Astro.props
+const t = getTranslations(lang)
+const seo = t.seo[landing.seoKey]
+const page = t[landing.pageKey]
+// Guides open with an illustration; lodging pages with an apartment photo worth preloading.
+const isGuide = Boolean(getLandingDecor(landing.key).illustration)
+const common = {
+	lang,
+	slug: landing.slug,
+	description: seo.metaDescription,
+	image: landing.heroImage,
+	homeLabel: page.breadcrumbHome,
+	currentLabel: page.breadcrumbCurrent,
+	faqs: page.faqs,
+}
+const jsonLd = isGuide
+	? guideLandingJsonLd({
+			...common,
+			headline: page.h1,
+			dateModified: GUIDE_REVIEWED_AT[landing.key as keyof typeof GUIDE_REVIEWED_AT],
+		})
+	: landing.key === "parking"
+		? parkingLandingJsonLd(common)
+		: lodgingLandingJsonLd(common)
+---
+
+<BaseLayout
+	lang={lang}
+	title={seo.title}
+	description={seo.metaDescription}
+	pathAfterLang={landing.slug}
+	ogImage={landing.heroImage}
+	ogType={isGuide ? "article" : undefined}
+	preloadImage={isGuide ? undefined : landing.heroImage}
+	jsonLd={jsonLd}
+>
+	{landing.key === "parking" ? <ParkingLandingPage lang={lang} /> : <TopicLandingPage lang={lang} landingKey={landing.key} />}
+</BaseLayout>

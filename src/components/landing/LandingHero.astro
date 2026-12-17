@@ -2,6 +2,7 @@
 import { DIRECT_BOOKING, directBookingUrl } from "../../constants/links"
 import { getTranslations, type Lang } from "../../constants/i18n"
 import { localizedPath } from "../../constants/site"
+import { apartmentPhotoAlt } from "../../constants/placePhotos"
 import type { IllustrationVariant } from "../../constants/landingDecor"
 import LandingIllustration from "./LandingIllustration.astro"
 import Icon from "./Icon.astro"
@@ -59,7 +60,7 @@ const rating = t.maintexts.rating
 		) : (
 			<img
 				src={heroImage}
-				alt=""
+				alt={apartmentPhotoAlt(lang, heroImage)}
 				class="absolute inset-0 -z-10 h-full w-full object-cover"
 				fetchpriority="high"
 				decoding="async"
