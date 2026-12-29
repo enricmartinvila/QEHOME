@@ -13,7 +13,7 @@ export const directBookingUrl = (lang: string) => (DIRECT_BOOKING ? `/${lang}/${
 export const CAL_MASSES_URL = "https://calmasses.com"
 
 export const WHATSAPP_URL =
-	"https://wa.me/34640955572?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20apartamento."
+	"https://wa.me/34640955572?text=Hola%2C%20me%20interesa%20QEhome.%20Mis%20fechas%20son%20del%20___%20al%20___%20y%20ser%C3%ADamos%20___%20personas.%20%C2%BFMe%20pod%C3%A9is%20dar%20precio%3F"
 
 export const PHONE_DISPLAY = "640 95 55 72"
 export const PHONE_TEL = "+34640955572"
